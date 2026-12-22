@@ -9,3 +9,6 @@ assets/
 *.md
 .agents/
 tokens.css
+
+# Rewritten by Expo CLI (expo install adds config plugins).
+app.json

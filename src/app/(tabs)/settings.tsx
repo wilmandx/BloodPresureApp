@@ -1,12 +1,10 @@
 import { AppText } from '@/components/AppText';
 import { Screen } from '@/components/Screen';
 
-export default function HomeScreen() {
+export default function SettingsScreen() {
   return (
     <Screen>
-      <AppText variant="headlineLg" accessibilityRole="header">
-        BP Tracker
-      </AppText>
+      <AppText tone="muted">Settings will appear here.</AppText>
     </Screen>
   );
 }
