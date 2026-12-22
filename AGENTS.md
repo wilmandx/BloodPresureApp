@@ -7,12 +7,16 @@ Treat TODO fields as unresolved questions, not approved requirements or executab
 - Scope or priorities: read the [project brief](PROJECT_BRIEF.md).
 - Behavior changes: check the [team workflow](docs/project-playbook.md) and relevant OpenSpec proposals and specifications when available.
 - System boundaries or storage: check the [architecture](docs/architecture.md), [data model](docs/data-model.md), and relevant accepted decisions in `docs/adr/`.
-- Interface or terminology: consult the [UX guide](docs/ui-ux.md) and [glossary](docs/glossary.md).
+- Terminology: consult the [glossary](docs/glossary.md).
 
 ## Development conventions
 
-- TODO: Identify reference implementations and project-specific naming rules.
-- TODO: List changes that require team approval before implementation.
+- This is an Expo/React Native app. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
+- Expo APIs can change between SDK versions. Check the installed Expo major version and its matching versioned documentation before using Expo, EAS, or React Native APIs; do not rely on remembered APIs.
+- Use Expo Router for navigation. Routes live in `src/app/`; keep non-route code such as components, hooks, and utilities outside that directory.
+- Use `npx expo install <package>` for Expo-compatible dependencies. If `bun.lock` is present, use `bunx` rather than `npx`.
+- Native `ios/` and `android/` directories are generated. Configure native behavior through `app.json` and config plugins; do not hand-edit generated native projects.
+- Run `npx expo-doctor` after changing Expo dependencies or configuration.
 
 ## Data handling
 

@@ -6,28 +6,34 @@ BP Tracker is a private Android app (iOS-compatible codebase) in which one adult
 
 ## Status and available features
 
-- Current stage: Concept and architecture defined. Implementation not started.
-- Working today: none yet (pre-implementation). Planned MVP: add, edit, and delete Readings; History; Trend with Period averages; System/Light/Dark Theme setting. See the [project brief](PROJECT_BRIEF.md).
+- Current stage: Runnable application foundation. The Home screen, History and Settings tabs, an Add Reading modal shell, the design tokens, and quality tooling are implemented.
+- Working today: navigation and visual foundation only. Reading storage and form behavior, populated History, Trend, persisted theme settings, and other MVP features are not implemented yet. See the [project brief](PROJECT_BRIEF.md).
 - Known limitations: Android only (iOS not built or verified); English UI only; no export or backup, so data is lost if the phone is lost or reset; not a medical device.
 
 ## Prerequisites
 
-- Node.js LTS and npm. TODO: pin the versions once scaffolded.
-- An Expo account for EAS Build (Android APK).
-- An Android phone or emulator.
-- A browser supported by Playwright for E2E tests.
-- TODO: confirm the exact tool versions and any global CLIs once the project is scaffolded.
+- Node.js 22 or newer and npm. The scaffold was verified with Node.js 24.13.0 and npm 11.6.2.
+- For Android device testing: Expo Go and an Android phone, or an Android emulator.
+- For end-to-end tests: Playwright Chromium (`npx playwright install chromium`).
 
 ## Getting started
 
-1. Install dependencies: TODO (add a verified command once the project is scaffolded).
-2. Configure the environment: none expected. The app needs no environment variables or credentials.
-3. Start the application: TODO (command and expected output).
-4. Confirm it works: TODO (for example, add a fictional Reading of 120/80 with pulse 70 and see it at the top of the History).
+1. Install dependencies: `npm ci`.
+2. Start the Expo development server: `npm start`. Open the app in Expo Go or an emulator; use `npm run web` to start the web version.
+3. No environment variables or credentials are required.
 
 ## Testing
 
-TODO: add verified commands for Jest component tests, Playwright E2E tests on the web build, linting, and type checking once the tooling is set up. Manual check: run an Android smoke test before every release.
+Run `npm run check` for ESLint, Prettier, TypeScript, and Jest component/navigation tests. Run `npx playwright install chromium` once, then `npm run test:e2e` for Playwright tests against the Expo web build. `npx expo-doctor` checks Expo configuration and dependency compatibility.
+
+The Android bundle was verified with `npx expo export --platform android`; a real Android device/emulator smoke test has not yet been performed. GitHub Actions CI is not configured.
+
+## Foundation details
+
+- The interface uses the Stride design tokens from `docs/DESIGN.md`. Barlow fonts are bundled locally; no runtime font download is needed.
+- Dark appearance is the current default. The System/Light/Dark setting and persistence are not implemented.
+- Android Auto Backup is disabled in the Expo app configuration.
+- The three bottom tabs are Home, History, and Settings. The Add Reading button opens an empty modal shell.
 
 ## Documentation
 
@@ -35,7 +41,7 @@ TODO: add verified commands for Jest component tests, Playwright E2E tests on th
 - [Project playbook](docs/project-playbook.md) and [agent instructions](AGENTS.md): how we work.
 - [Architecture](docs/architecture.md) and [ADRs](docs/adr/): system design and foundational trade-offs ([decision template](docs/adr/template.md)).
 - [Glossary](docs/glossary.md): canonical domain terms.
-- [Data model](docs/data-model.md), [user experience](docs/ui-ux.md), and [design system](docs/design-system.md): shared references.
+- [Data model](docs/data-model.md) and [design system](docs/DESIGN.md): shared references.
 
 ## Ownership and license
 

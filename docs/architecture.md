@@ -24,12 +24,12 @@ Rationale: [ADR-0003](adr/0003-quality-tooling.md).
 | Concern | Tool and preset | Enforced at |
 | --- | --- | --- |
 | UI component tests | Jest (`jest-expo`) + React Native Testing Library | CI |
-| UI end-to-end tests | Playwright against the Expo web build, plus a manual Android smoke check per release | CI (Playwright); before each release (manual check) |
-| Linting | ESLint with `eslint-config-expo` (flat config) | Editor, pre-commit (Husky + lint-staged), CI |
-| Formatting | Prettier | Editor, pre-commit (Husky + lint-staged), CI |
-| Type checking | TypeScript `strict`, `tsc --noEmit` | Editor, CI |
+| UI end-to-end tests | Playwright against the Expo web build, plus a manual Android smoke check per release | Local Playwright command; Android check before release. CI not configured. |
+| Linting | ESLint with `eslint-config-expo` (flat config) | Local and pre-commit (Husky + lint-staged). CI not configured. |
+| Formatting | Prettier | Local and pre-commit (Husky + lint-staged). CI not configured. |
+| Type checking | TypeScript `strict`, `tsc --noEmit` | Local check. CI not configured. |
 
-CI runs on GitHub Actions. TODO: define the workflow once the project is scaffolded.
+GitHub Actions CI is not configured; adding it remains deferred.
 
 ## Data flow and failure handling
 

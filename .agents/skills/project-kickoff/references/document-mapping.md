@@ -140,7 +140,7 @@ Date: <YYYY-MM-DD> | Decision makers: <Owner/Team>
 ## 4. `docs/architecture.md` — High-Level System Design
 
 **Owns:** System boundary, macro components and chosen stack, UI testing approach, convention enforcement, high-level request/data flow, trust & privacy boundaries, runtime/deployment model, and links to ADRs.
-**Excludes:** Field-level entity schemas (leave for `docs/data-model.md`) and UI layout/tokens (leave for `docs/ui-ux.md` and `docs/design-system.md`).
+**Excludes:** Field-level entity schemas (leave for `docs/data-model.md`) and UI layout/tokens (leave for `docs/DESIGN.md`).
 
 ### Rules
 - Distinguish what is **chosen for the project** from what remains **open (`TODO`)**.
