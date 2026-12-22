@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.expo/
+playwright-report/
+test-results/
+package-lock.json
+assets/
+# Documentation is reviewed by hand, not auto-formatted.
+*.md
+.agents/
+tokens.css
