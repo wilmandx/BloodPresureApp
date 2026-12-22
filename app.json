@@ -24,7 +24,7 @@
       "favicon": "./assets/favicon.png",
       "output": "single"
     },
-    "plugins": ["expo-router", "expo-status-bar"],
+    "plugins": ["expo-router", "expo-status-bar", "expo-font"],
     "experiments": {
       "typedRoutes": true
     }

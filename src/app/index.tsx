@@ -1,9 +1,12 @@
-import { Text, View } from 'react-native';
+import { AppText } from '@/components/AppText';
+import { Screen } from '@/components/Screen';
 
 export default function HomeScreen() {
   return (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-      <Text>BP Tracker</Text>
-    </View>
+    <Screen>
+      <AppText variant="headlineLg" accessibilityRole="header">
+        BP Tracker
+      </AppText>
+    </Screen>
   );
 }
