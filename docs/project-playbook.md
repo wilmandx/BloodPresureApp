@@ -30,7 +30,7 @@ This is a suggested layout, not a list of existing files. Create each document w
 │   ├── project-playbook.md
 │   ├── architecture.md
 │   ├── data-model.md
-│   ├── ui-ux.md
+│   ├── DESIGN.md
 │   ├── glossary.md
 │   └── adr/
 │       └── 0001-storage-choice.md
@@ -42,7 +42,7 @@ This is a suggested layout, not a list of existing files. Create each document w
 └── tests/
 ```
 
-Start the project brief, then write a short README and instructions for AI agents. Document the architecture as decisions take shape. Add `data-model.md` for entities and relationships, `ui-ux.md` for interface conventions, and `glossary.md` for domain terms that need clarification.
+Start the project brief, then write a short README and instructions for AI agents. Document the architecture as decisions take shape. Add `data-model.md` for entities and relationships, `DESIGN.md` for interface conventions, and `glossary.md` for domain terms that need clarification.
 
 ## README or project brief?
 

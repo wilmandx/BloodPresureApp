@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.expo/
+playwright-report/
+test-results/
+package-lock.json
+assets/
+# Documentation is reviewed by hand, not auto-formatted.
+*.md
+.agents/
+tokens.css
+
+# Rewritten by Expo CLI (expo install adds config plugins).
+app.json
